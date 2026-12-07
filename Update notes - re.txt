@@ -1,4 +1,19 @@
 ↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔
+One-hundred-twenty-first release (1.10.8) {12/06/2026} [bugfix release]: 
+
+Bugfixes:
+	→fixed bug where the AI would only count up to 50 of its own units for purchasing-related calculations
+	→fixed game crash when the AI attempts to buy units past the maximum due to its counting mismatch
+	→fixed oversight that caused the list of available units to purchase in Jake's Trial to be incorrect
+	→fixed animation setting being reset to 0x1 during universal game save load if it was greater than 0x4
+	→fixed game crash caused by the AI during its purchase routines
+	→fixed Income Tax skill not being included in the property income calculation
+	→fixed faction color menu command setting colors for faction+1 instead of the current faction
+	→fixed tag names only printing up to 12 characters on the tag power screen
+	→fixed incorrect Hachi dialogue when attempting to purchase Clone COs
+
+
+↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔↔
 One-hundred-twentieth release (1.10.7) {10/13/2026} [bugfix release]: 
 
 Bugfixes:
